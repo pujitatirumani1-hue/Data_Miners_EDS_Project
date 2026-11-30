@@ -47,7 +47,7 @@ SVM achieved the highest accuracy in our comparison.
 
 ## How to Run
 
-1. Download the dataset from the Kaggle link above.
+1. Download the dataset from the Kaggle link above, use only the Human and Non Human folders.
 2. Open the notebook in Google Colab or Jupyter Notebook.
 3. Install the required libraries.
 4. Update the dataset path in the notebook.

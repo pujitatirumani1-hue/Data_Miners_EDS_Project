@@ -1,0 +1,31 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Jupyter Notebook temporary files
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Raw dataset files (dataset is downloaded separately from Kaggle)
+voice_data.zip
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.ogg
+
+# Keep the dataset documentation in Git
+dataset/*
+!dataset/README.md
+
+# Local secrets and environment files
+.env
+.env.*
+
+# Operating system files
+.DS_Store
+Thumbs.db

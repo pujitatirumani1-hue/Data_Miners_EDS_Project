@@ -5,7 +5,6 @@
 The project uses the publicly available **Human and Non-Human Voices** dataset from Kaggle.
 
 - **Dataset:** Human and Non-Human Voices
-- **Author:** aabdurazzoq
 - **Source:** [Kaggle Dataset](https://www.kaggle.com/datasets/aabdurazzoq/human-and-nonhuman-voices)
 
 ## Dataset Overview

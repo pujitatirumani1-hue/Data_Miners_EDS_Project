@@ -63,5 +63,3 @@ SVM achieved the highest accuracy in our comparison.
 - Pujita Tirumani - SE24UCSE063
 - Namratha Hannah - SE24UCSE104
 - Satya Harini - SE24UCSE065
-
-**Course:** CS5113 – Essentials of Data Science
